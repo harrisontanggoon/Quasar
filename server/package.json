@@ -1,0 +1,23 @@
+{
+  "name": "quasar-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend for the Quasar site: accounts, auth, Stripe checkout, plan-gated downloads.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "stripe": "^17.5.0"
+  }
+}

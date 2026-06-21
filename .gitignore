@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+**/.DS_Store
+
+# Node
+node_modules/
+
+# Backend runtime/secrets
+server/data/
+server/.env
+
+# Local tooling config (machine-specific paths)
+.claude/
