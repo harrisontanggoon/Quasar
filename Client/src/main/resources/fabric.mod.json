@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "quasar",
+  "version": "${version}",
+  "name": "Quasar Client",
+  "description": "A clean, Quasar-themed utility client (HUD + quick-settings). No cheats. Press Right Shift to open the menu.",
+  "authors": ["Quasar"],
+  "contact": {
+    "homepage": "https://quasar.example"
+  },
+  "license": "ARR",
+  "icon": "assets/quasar/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.quasar.client.QuasarClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
